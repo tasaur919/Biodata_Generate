@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+select {
+  max-width: 100% !important; /* Screen se bahar na nikle */
+}
+
+select option {
+  white-space: nowrap;     /* Text ek line me rahe */
+  overflow: hidden;        /* Bahar n nikle */
+  text-overflow: ellipsis; /* Agar text bada ho toh "..." dikhaye */
+}
